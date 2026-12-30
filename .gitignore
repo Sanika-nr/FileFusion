@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+backend/.venv/
+
+# Environment & temp files
+.env
+.env.local
+*.log
+tmp/
+uploads/
